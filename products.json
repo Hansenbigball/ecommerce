@@ -1,0 +1,92 @@
+{
+  "products": {
+    "-NhnpoR9ca5KYtfD9uJh": {
+      "category": "Dress",
+      "color": "Pink",
+      "description": "Smooth, comfortable dress with an elegant cut suitable for business wear.",
+      "image": "https://image.uniqlo.com/UQ/ST3/id/imagesgoods/462587/item/idgoods_11_462587.jpg?width=750",
+      "name": "AIRism Ultra Stretch Sleeveless Dress",
+      "price": "399000",
+      "shipping": "20000",
+      "size": "S",
+      "stock": 10
+    },
+    "-NhnqXLUngTnnpMleFG8": {
+      "category": "T-Shirts (Short Sleeves)",
+      "color": "Purple",
+      "description": "Smooth AIRism cotton-look fabric.",
+      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/457939/sub/goods_457939_sub14.jpg?width=750",
+      "name": "AIRism Cotton Short Sleeve T-Shirt",
+      "price": "199000",
+      "shipping": "20000",
+      "size": "L",
+      "stock": 8
+    },
+    "-NhnrABC001": {
+      "category": "T-Shirts (Short Sleeves)",
+      "color": "Black",
+      "description": "Classic black tee with premium cotton feel.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "name": "Classic Black Crew Neck Tee",
+      "price": "149000",
+      "shipping": "20000",
+      "size": "M",
+      "stock" : 15
+    },
+    "-NhnrABC002": {
+      "category": "T-Shirts (Short Sleeves)",
+      "color": "Yellow",
+      "description": "Bright and cheerful yellow tee for everyday wear.",
+      "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400",
+      "name": "Sunshine Yellow Graphic Tee",
+      "price": "179000",
+      "shipping": "20000",
+      "size": "M",
+      "stock": 9
+    },
+    "-NhnrABC003": {
+      "category": "Tank Tops",
+      "color": "Blue",
+      "description": "Lightweight blue tank top perfect for summer.",
+      "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400",
+      "name": "Summer Blue Tank Top",
+      "price": "129000",
+      "shipping": "20000",
+      "size": "S",
+      "stock": 11
+    },
+    "-NhnrABC004": {
+      "category": "Tank Tops",
+      "color": "Green",
+      "description": "Floral patterned tank top with vibrant print.",
+      "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400",
+      "name": "Floral Printed Tank Top",
+      "price": "159000",
+      "shipping": "20000",
+      "size": "S",
+      "stock": 20
+    },
+    "-NhnrABC005": {
+      "category": "T-Shirts (Short Sleeves)",
+      "color": "White",
+      "description": "Essential white tee, versatile and comfortable.",
+      "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400",
+      "name": "Essential White Tee",
+      "price": "139000",
+      "shipping": "20000",
+      "size": "L",
+      "stock": 18
+    },
+    "-NhnrABC006": {
+      "category": "Tank Tops",
+      "color": "Purple",
+      "description": "Casual purple tank with a relaxed fit.",
+      "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400",
+      "name": "Casual Purple Tank",
+      "price": "119000",
+      "shipping": "20000",
+      "size": "M",
+      "stock": 13
+    }
+  }
+}
